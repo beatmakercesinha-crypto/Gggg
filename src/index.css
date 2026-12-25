@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #05030d;
+    font-family: 'Rajdhani', system-ui, -apple-system, sans-serif;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.font-display {
+  font-family: 'Orbitron', system-ui, sans-serif;
+}
+
+.font-hud {
+  font-family: 'Rajdhani', system-ui, sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes judgementPop {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 8px) scale(0.72);
+  }
+  20% {
+    opacity: 1;
+    transform: translate(-50%, -2px) scale(1.12);
+  }
+  70% {
+    opacity: 1;
+    transform: translate(-50%, -8px) scale(1.0);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -18px) scale(0.92);
+  }
+}
+
+@keyframes confettiFall {
+  0% {
+    transform: translate3d(0, -10vh, 0) rotate(0deg);
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(var(--drift, 40px), 108vh, 0) rotate(var(--spin, 540deg));
+    opacity: 0;
+  }
+}
+
+@keyframes burstScale {
+  0% {
+    opacity: 0;
+    transform: scale(0.86);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-judgement-pop {
+  animation: judgementPop 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-burst-in {
+  animation: burstScale 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}

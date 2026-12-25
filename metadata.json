@@ -1,0 +1,6 @@
+{
+  "name": "Beatzone Rhythm",
+  "description": "3D audio-reactive neon rhythm game and vertical 9:16 music video experience synced to your uploaded audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
